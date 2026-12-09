@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Criando um Menu Responsivo - Primeira Vez</title>
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Arthur Morgan</h1>
+            </div>
+                <div class="nav-list">
+                    <ul>
+                        <li><a class="nav-item" href="#">Início</a></li>
+                        <li><a class="nav-item" href="#">Projetos</a></li>
+                        <li><a class="nav-item" href="#">Cursos</a></li>
+                        <li><a class="nav-item" href="#">Sobre</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-button">
+                    <button><a href="#">Faça Login</a></button>
+                </div>
+
+                <div class="mobile-menu-icon">
+                    <button onclick="menuShow()"><img class="icon" src="assets/menu.svg"></button>
+                </div>
+        </nav>
+
+        <div class="mobile-menu">
+            <ul>
+                <li><a class="nav-item" href="#">Início</a></li>
+                <li><a class="nav-item" href="#">Projetos</a></li>
+                <li><a class="nav-item" href="#">Cursos</a></li>
+                <li><a class="nav-item" href="#">Sobre</a></li>
+            </ul>
+
+            <div class="nav-button">
+                <button><a href="#">Faça Login</a></button>
+            </div>
+        </div>
+    </header>
+    
+</body>
+</html>
